@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prometeon</title>
+
+<style>
+body{font-family:Arial;background:#eef3f9;margin:0}
+.tab, .tabs {display:none!important}
+.novo-topo{padding:20px;background:linear-gradient(135deg,#1b2f6d,#3f6fd1);color:#fff;border-radius:0 0 25px 25px}
+.carousel{display:flex;overflow-x:auto;gap:10px;padding:15px}
+.card{min-width:140px;background:#fff;border-radius:14px;padding:15px;text-align:center;font-weight:bold;box-shadow:0 5px 15px rgba(0,0,0,.1)}
+</style>
+</head>
+
+<body>
+
+<div class="novo-topo">
+<h1>Manutenção Prometeon</h1>
+<p>Sistema industrial</p>
+</div>
+
+<div class="carousel">
+<div class="card" onclick="abrir('dashboard')">Dashboard</div>
+<div class="card" onclick="abrir('programacao')">Programação</div>
+<div class="card" onclick="abrir('pendencias')">Pendências</div>
+<div class="card" onclick="abrir('materiais')">Materiais</div>
+</div>
+
+<script>
+function abrir(nome){
+document.querySelectorAll('.tab').forEach(b=>{
+if(b.dataset.tab===nome){b.click()}
+})
+}
+</script>
+
+</body>
+</html>
